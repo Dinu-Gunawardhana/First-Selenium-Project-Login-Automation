@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://practicetestautomation.com/practice-test-login/" >
+<suite name="Selenium Login Test Suite">
+
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+</suite>
