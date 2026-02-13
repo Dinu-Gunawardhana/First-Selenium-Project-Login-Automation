@@ -20,15 +20,15 @@ public class LoginTest extends BaseTest {
         Assert.assertEquals(actualText, expectedText);
     }
 
-    //@Test
-   // public void invalidLoginTest() {
+@Test
+   public void invalidLoginTest() {
 
-       // driver.findElement(By.id("username")).sendKeys("wrongUser");
-       // driver.findElement(By.id("password")).sendKeys("wrongPass");
-      //  driver.findElement(By.id("submit")).click();
+       driver.findElement(By.id("username")).sendKeys("wrongUser");
+       driver.findElement(By.id("password")).sendKeys("wrongPass");
+       driver.findElement(By.id("submit")).click();
 
-       // String errorMessage = driver.findElement(By.id("error")).getText();
-       // Assert.assertTrue(errorMessage.contains("Your username is invalid"));
-   // }
+       String errorMessage = driver.findElement(By.id("error")).getText();
+       Assert.assertTrue(errorMessage.contains("Your username is invalid"));
+   }
 }
 
